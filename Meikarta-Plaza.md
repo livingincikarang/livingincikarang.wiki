@@ -1,0 +1,1 @@
+Area Commersial dengan status Strata Title
